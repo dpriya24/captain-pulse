@@ -1,0 +1,5 @@
+quadrant,intervention,captains,avg_predicted_prob,avg_estimated_clv,total_intervention_cost
+high_risk__high_clv,OPS_CALL_BONUS,6,0.67179555,18385.302,10800
+high_risk__low_clv,SMS_LIGHT,123,0.5927875487804878,8855.069463414635,43050
+low_risk__high_clv,NO_ACTION,835,0.020283217184107784,28003.643928143712,0
+low_risk__low_clv,NO_ACTION,717,0.09061539680386332,13196.883146443515,0
